@@ -1,4 +1,4 @@
-# IL2CPP Offset Finder for Unity Android Games ( Thằng nào mang bán cả nhà chết )
+# IL2CPP Offset Finder for Unity Android Games
 
 Thư viện này giúp tìm địa chỉ method và offset field trong game Unity sử dụng IL2CPP trên Android mà không cần dùng Il2CppDumper.
 
